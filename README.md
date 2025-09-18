@@ -1,6 +1,18 @@
 # PDF Literature Renamer
 
+[![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+
 A Python script to automatically rename PDF files in your literature collection to follow a consistent "Year-Title" format. The script extracts metadata and content from PDF files to determine the publication year and title, then renames them accordingly.
+
+## 🎯 Why Use This Tool?
+
+- **Organize Literature Collections**: Transform messy filenames into clean, consistent formats
+- **Academic Research**: Perfect for managing research papers and academic publications  
+- **Chronological Sorting**: Files are automatically organized by publication year
+- **Batch Processing**: Handle hundreds of PDFs at once
+- **Safe Preview**: Dry-run mode lets you see changes before applying them
 
 ## Features
 
@@ -171,16 +183,54 @@ Before running on important files, consider:
 - PyPDF2 library
 - python-dateutil library
 
-## License
-
-This script is provided as-is for academic and personal use. Feel free to modify and adapt for your needs.
-
 ## Contributing
 
 If you encounter issues or have suggestions for improvements:
+
 1. Check the log file for detailed error information
 2. Test with `--dry-run` to isolate issues
 3. Consider the PDF quality and metadata availability
+4. Open an issue on GitHub with:
+   - Your operating system
+   - Python version
+   - Sample PDF that causes issues (if possible)
+   - Complete error message
+
+### Development Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/pdf-literature-renamer.git
+cd pdf-literature-renamer
+
+# Create virtual environment
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run tests
+python Rename.py --help
+```
+
+### Pull Requests
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments
+
+- Built with [PyPDF2](https://pypdf2.readthedocs.io/) for PDF processing
+- Inspired by the need for organized academic literature collections
+- Thanks to all contributors who help improve this tool
 
 ---
 
